@@ -4,7 +4,7 @@ This repository contains my custom-built trading strategies and indicators for s
 
 ## 🔧 Strategies Included
 - EMA + RSI Trend Strategy
-- Engulfing Pattern Setup (coming soon)
+- Bullish Engulfing Strategy (with RSI confirmation)
 - Retracement-based Entries (planned)
 
 ## 📊 Strategy Logic Example
